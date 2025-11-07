@@ -10,6 +10,8 @@ Ce projet met en pratique les **principes fondamentaux de la programmation orien
 
 ## Structure générale du projet
 
+![Diagramme de classe RPG.png](Diagramme%20de%20classe%20RPG.png)
+
 Le projet est organisé autour de plusieurs domaines fonctionnels bien distincts :
 
 | Domaine | Classes principales | Rôle |
